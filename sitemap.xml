@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://josemhr.github.io/TaosGameMaker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://josemhr.github.io/TaosGameMaker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josemhr.github.io/TaosGameMaker/?lang=es"/>
+  </url>
+  <url>
+    <loc>https://josemhr.github.io/TaosGameMaker/?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://josemhr.github.io/TaosGameMaker/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josemhr.github.io/TaosGameMaker/?lang=es"/>
+  </url>
+  <url>
+    <loc>https://josemhr.github.io/TaosGameMaker/getting-started.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://josemhr.github.io/TaosGameMaker/getting-started.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josemhr.github.io/TaosGameMaker/getting-started.html?lang=es"/>
+  </url>
+  <url>
+    <loc>https://josemhr.github.io/TaosGameMaker/getting-started.html?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://josemhr.github.io/TaosGameMaker/getting-started.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josemhr.github.io/TaosGameMaker/getting-started.html?lang=es"/>
+  </url>
+  <url>
+    <loc>https://josemhr.github.io/TaosGameMaker/architecture.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://josemhr.github.io/TaosGameMaker/architecture.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josemhr.github.io/TaosGameMaker/architecture.html?lang=es"/>
+  </url>
+  <url>
+    <loc>https://josemhr.github.io/TaosGameMaker/architecture.html?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://josemhr.github.io/TaosGameMaker/architecture.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josemhr.github.io/TaosGameMaker/architecture.html?lang=es"/>
+  </url>
+  <url>
+    <loc>https://josemhr.github.io/TaosGameMaker/data-formats.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://josemhr.github.io/TaosGameMaker/data-formats.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josemhr.github.io/TaosGameMaker/data-formats.html?lang=es"/>
+  </url>
+  <url>
+    <loc>https://josemhr.github.io/TaosGameMaker/data-formats.html?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://josemhr.github.io/TaosGameMaker/data-formats.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josemhr.github.io/TaosGameMaker/data-formats.html?lang=es"/>
+  </url>
+  <url>
+    <loc>https://josemhr.github.io/TaosGameMaker/faq.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://josemhr.github.io/TaosGameMaker/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josemhr.github.io/TaosGameMaker/faq.html?lang=es"/>
+  </url>
+  <url>
+    <loc>https://josemhr.github.io/TaosGameMaker/faq.html?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://josemhr.github.io/TaosGameMaker/faq.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josemhr.github.io/TaosGameMaker/faq.html?lang=es"/>
+  </url>
+</urlset>

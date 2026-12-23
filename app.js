@@ -260,11 +260,44 @@ const urlParams = typeof window !== 'undefined' && window.location ? new URLSear
 const langParam = urlParams ? urlParams.get('lang') : null;
 let currentLang = (langParam && translations[langParam]) ? langParam : (localStorage.getItem('tgm_lang') || (navigator.language && navigator.language.startsWith('es') ? 'es' : 'en'));
 
+// SEO per language: title, description and canonical URL (?lang=es for Spanish).
+// English is the default version, so it keeps the clean URL.
+const SITE_URL = 'https://josemhr.github.io/TaosGameMaker/';
+const PAGE = (location.pathname.split('/').pop() || 'index.html');
+const SEO_ES = {
+  'index.html': ['Taos Game Maker — Framework JRPG basado en datos y estudio sin código para Godot 4', 'Motor de RPG gratuito y de código abierto basado en datos, con un estudio web local para Godot 4: mundos 3D, mazmorras en primera persona, combate táctico y narrativa ramificada con bases de datos JSON.'],
+  'getting-started.html': ['Primeros pasos — Documentación de Taos Game Maker', 'Guía rápida de Taos Game Maker: requisitos, instalación en 3 pasos y cómo abrir el estudio web local con Godot 4.3+.'],
+  'architecture.html': ['Arquitectura — Documentación de Taos Game Maker', 'Arquitectura técnica de Taos Game Maker: las tres capas que conectan las bases de datos JSON, el estudio web local y Godot 4.'],
+  'data-formats.html': ['Esquemas de datos — Documentación de Taos Game Maker', 'Especificación ilustrativa de los esquemas JSON de Taos Game Maker: cómo se estructuran enemigos, misiones y diálogos en datos legibles.'],
+  'faq.html': ['Preguntas frecuentes y licencia — Documentación de Taos Game Maker', 'Preguntas frecuentes sobre Taos Game Maker: licencia libre de código abierto, uso sin royalties, plataformas compatibles y herramientas incluidas.']
+};
+const SEO_EN = { title: document.title, description: document.querySelector('meta[name="description"]')?.getAttribute('content') || '' };
+function applySeo(lang) {
+  const es = SEO_ES[PAGE];
+  document.title = lang === 'es' && es ? es[0] : SEO_EN.title;
+  document.querySelector('meta[name="description"]')?.setAttribute('content', lang === 'es' && es ? es[1] : SEO_EN.description);
+  let canonical = document.querySelector('link[rel="canonical"]');
+  if (!canonical) {
+    canonical = document.createElement('link');
+    canonical.rel = 'canonical';
+    document.head.append(canonical);
+  }
+  const page = PAGE === 'index.html' ? '' : PAGE;
+  canonical.href = SITE_URL + page + (lang === 'es' ? '?lang=es' : '');
+  if (/^https?:$/.test(location.protocol)) {
+    const params = new URLSearchParams(location.search);
+    if (lang === 'es') params.set('lang', 'es'); else params.delete('lang');
+    const query = params.toString();
+    history.replaceState(null, '', location.pathname + (query ? `?${query}` : '') + location.hash);
+  }
+}
+
 function setLanguage(lang) {
   if (!translations[lang]) return;
   currentLang = lang;
   localStorage.setItem('tgm_lang', lang);
   document.documentElement.setAttribute('lang', lang);
+  applySeo(lang);
 
   // Update switcher button active state
   document.querySelectorAll('.lang-btn').forEach(btn => {
